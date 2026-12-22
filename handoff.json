@@ -1,0 +1,38 @@
+{
+  "backend": "Vulkan",
+  "base_zip_sha256": "04ac7641bd9e4f9bb0f10fa7056bc624a508e97eb20557e7f96e5f8ffff375a6",
+  "cases": [
+    {
+      "decision": "host",
+      "elapsed_ns": 222836080,
+      "process_cpu_ns": 219519766,
+      "readback_bytes": 16,
+      "reads": 2,
+      "submissions": 2,
+      "upload_bytes": 60,
+      "writes": 2
+    },
+    {
+      "decision": "gpu",
+      "elapsed_ns": 23121939,
+      "process_cpu_ns": 13711026,
+      "readback_bytes": 16,
+      "reads": 1,
+      "submissions": 1,
+      "upload_bytes": 24,
+      "writes": 1
+    }
+  ],
+  "date": "2026-12-22",
+  "device": "Quadro P2200",
+  "seed": 23,
+  "source": "7279d717f29449e0e4d1f9f81a285a51aac81ea1",
+  "stdout_sha256": "66a9f6bad3ed8880361c370d059be760db0ba0004a2b68275e65a050876ab3be",
+  "verified_words": [
+    1429428306,
+    77597708,
+    3229874082,
+    75499785
+  ],
+  "wgpu": "0.33.0"
+}

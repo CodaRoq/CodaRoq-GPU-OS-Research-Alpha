@@ -1,0 +1,48 @@
+{
+  "backend": "Vulkan",
+  "base_zip_sha256": "c2ee827a432ddb6804a208daddf6380688b3d53e0e099af59467da3c2b980450",
+  "completed_tasks": 64,
+  "compute_pass": {
+    "durations_ns": [
+      1547104.0
+    ],
+    "enabled": true,
+    "epochs": 1,
+    "host_clock_fallback": false,
+    "query_count": 2,
+    "query_value_unit": "native_units_scaled_by_timestamp_period_ns",
+    "query_values": [
+      [
+        1797959204691507360,
+        1797959204693054464
+      ]
+    ],
+    "readback_bytes": 256,
+    "resolve_stride_bytes": 256,
+    "scope": "compute_pass_only",
+    "source": "gpu_timestamp_query",
+    "timestamp_period_ns": 1.0,
+    "total_ns": 1547104.0
+  },
+  "date": "2026-12-22",
+  "device": "Quadro P2200",
+  "elapsed_ns": 1060419007,
+  "executed_instructions": 1984,
+  "metrics": {
+    "application_arena_bytes": 24448,
+    "compute_dispatches": 1,
+    "gpu_execution_seconds": null,
+    "host_api_readback_bytes": 27280,
+    "host_api_upload_bytes": 18720,
+    "host_submit_cpu_seconds": 0.10335300400000003,
+    "physical_pcie_bytes": null,
+    "requested_workgroups_per_dispatch": 2,
+    "submission_owner": "runtime",
+    "wait_wall_seconds": 0.03446152503602207
+  },
+  "process_cpu_ns": 1057488483,
+  "source": "e5deca0e06822fd58f5d79b19911c011d497d0b1",
+  "stdout_sha256": "c97b70068f38ba4f2fd7d218326d08563269a5d5515205cad807545f0872c98f",
+  "verified_words": 6112,
+  "wgpu": "0.33.0"
+}

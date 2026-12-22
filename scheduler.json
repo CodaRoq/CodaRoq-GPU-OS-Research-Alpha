@@ -1,0 +1,55 @@
+{
+  "backend": "Vulkan",
+  "commands": [
+    "17 - 2 3 - 5 - 7",
+    "%1.2*",
+    "%1*",
+    "%1.3*"
+  ],
+  "compute_submissions": 1,
+  "date": "2026-12-22",
+  "device": "Quadro P2200",
+  "end_to_end_ns": 1515079475,
+  "exit_code": 0,
+  "host_process_ns": 1514211749,
+  "readback_bytes": 32,
+  "reads": 1,
+  "results": [
+    {
+      "command": 1,
+      "digest": 1429428306,
+      "grants": 12,
+      "reference_leaves": 5,
+      "releases": 12,
+      "status": 77597708
+    },
+    {
+      "command": 2,
+      "error": 3489660929,
+      "rejected": true
+    },
+    {
+      "command": 3,
+      "digest": 3229874082,
+      "grants": 9,
+      "reference_leaves": 3,
+      "releases": 9,
+      "status": 75499785
+    },
+    {
+      "command": 4,
+      "digest": 702642723,
+      "grants": 7,
+      "reference_leaves": 2,
+      "releases": 7,
+      "status": 75499271
+    }
+  ],
+  "seed": 23,
+  "source": "92079d1b78a84936e2d53a87cf285ded7245580f",
+  "stdout_sha256": "c9c257d060b1cef5de377f8313629c93e862f164321c04214bb948b2524379eb",
+  "transfer_and_execution_ns": 128816663,
+  "upload_bytes": 36,
+  "wgpu": "0.33.0",
+  "writes": 1
+}

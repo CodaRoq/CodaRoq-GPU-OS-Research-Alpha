@@ -1,0 +1,155 @@
+{
+  "source": "26678df0840960ecc8a1c8652268a59d54007736",
+  "device": "Quadro P2200",
+  "backend": "Vulkan",
+  "date": "2026-12-22",
+  "phases": [
+    {
+      "elapsed_seconds": 0.176559,
+      "phase": "bindings"
+    },
+    {
+      "elapsed_seconds": 0.604786,
+      "phase": "create_device"
+    },
+    {
+      "elapsed_seconds": 0.861415,
+      "phase": "bootstrap_encode"
+    },
+    {
+      "elapsed_seconds": 2.000221,
+      "phase": "bootstrap_submit"
+    },
+    {
+      "elapsed_seconds": 2.017384,
+      "phase": "bootstrap_submit_returned"
+    },
+    {
+      "elapsed_seconds": 2.058617,
+      "phase": "bootstrap_complete"
+    },
+    {
+      "elapsed_seconds": 2.05885,
+      "phase": "compute_encode"
+    },
+    {
+      "elapsed_seconds": 2.075988,
+      "phase": "compute_submit"
+    },
+    {
+      "elapsed_seconds": 2.076106,
+      "phase": "compute_submit_returned"
+    },
+    {
+      "elapsed_seconds": 2.07636,
+      "phase": "compute_complete"
+    },
+    {
+      "elapsed_seconds": 2.076508,
+      "phase": "layers_encode"
+    },
+    {
+      "elapsed_seconds": 2.094069,
+      "phase": "layers_submit"
+    },
+    {
+      "elapsed_seconds": 2.09417,
+      "phase": "layers_submit_returned"
+    },
+    {
+      "elapsed_seconds": 2.094581,
+      "phase": "layers_complete"
+    },
+    {
+      "elapsed_seconds": 2.094779,
+      "phase": "composite_encode"
+    },
+    {
+      "elapsed_seconds": 2.095079,
+      "phase": "composite_submit"
+    },
+    {
+      "elapsed_seconds": 2.09515,
+      "phase": "composite_submit_returned"
+    },
+    {
+      "elapsed_seconds": 2.09544,
+      "phase": "composite_complete"
+    },
+    {
+      "elapsed_seconds": 2.095857,
+      "events": 18,
+      "phase": "synthetic_input",
+      "text": "GPU ready"
+    },
+    {
+      "elapsed_seconds": 54.579217,
+      "phase": "live_compute_encode"
+    },
+    {
+      "elapsed_seconds": 54.579767,
+      "phase": "live_compute_submit"
+    },
+    {
+      "elapsed_seconds": 54.580004,
+      "phase": "live_compute_submit_returned"
+    },
+    {
+      "elapsed_seconds": 54.58503,
+      "phase": "live_compute_complete"
+    },
+    {
+      "elapsed_seconds": 54.585314,
+      "phase": "live_layers_encode"
+    },
+    {
+      "elapsed_seconds": 54.585852,
+      "phase": "live_layers_submit"
+    },
+    {
+      "elapsed_seconds": 54.585976,
+      "phase": "live_layers_submit_returned"
+    },
+    {
+      "elapsed_seconds": 54.588397,
+      "phase": "live_layers_complete"
+    },
+    {
+      "elapsed_seconds": 54.588706,
+      "phase": "live_composite_encode"
+    },
+    {
+      "elapsed_seconds": 54.589116,
+      "phase": "live_composite_submit"
+    },
+    {
+      "elapsed_seconds": 54.589237,
+      "phase": "live_composite_submit_returned"
+    },
+    {
+      "elapsed_seconds": 54.590897,
+      "phase": "live_composite_complete"
+    },
+    {
+      "elapsed_seconds": 54.591122,
+      "phase": "readback"
+    },
+    {
+      "elapsed_seconds": 54.647505,
+      "phase": "cleanup"
+    },
+    {
+      "elapsed_seconds": 54.648825,
+      "format": "rgba8unorm-srgb",
+      "hardware_acceptance": false,
+      "height": 800,
+      "phase": "captured",
+      "rgba_sha256": "66e76d9aacb2ee919f21494b8933bf71ebccb9d0aa7e641310d3ebb37d544e31",
+      "width": 1280,
+      "x11": false
+    }
+  ],
+  "stdout_sha256": "9ac899ebc9907bbb901556df90b506169213a73c522ad13901202717e55d7246",
+  "png_sha256": "a29715ae8efbf5519a6bd99420740b5b2b0ca75ef3827726ec44394f281db917",
+  "scope": "Synthetic key events. Offscreen GPU output. No physical input or screen observation."
+}

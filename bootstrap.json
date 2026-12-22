@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "15504f541cfe49dfb94ab4c8010982f1f2214413f050ccc8bd3a3474cd7fc976",
+  "bindings": {
+    "distributions": {
+      "cffi": "2.1.1",
+      "numpy": "2.5.5",
+      "pycparser": "3.12",
+      "rendercanvas": "3.0.1",
+      "wgpu": "0.33.0"
+    },
+    "loaded_native_library": "wgpu/resources/libwgpu_native-release.so",
+    "native_libraries": {
+      "wgpu/resources/libwgpu_native-release.so": "be0d8270dd9d78e1039eeb413ee21be8a89776a752e56d6b0f57eefbbc2d749c"
+    },
+    "native_version": [
+      29,
+      0,
+      1,
+      1
+    ],
+    "origin": "checkout-local .deps/wgpu",
+    "wgpu_version": "0.33.0"
+  },
+  "bootstrap": "fresh",
+  "compute_submissions": 0,
+  "date": "2026-12-22",
+  "exit_code": 0,
+  "files_checked": 30,
+  "imports": [
+    "research.direct_gpu.alpha_demo",
+    "research.direct_gpu.alpha_programs"
+  ],
+  "machine": "x86_64",
+  "platform": "Linux",
+  "python": "3.12.3",
+  "scope": "Fresh archive verification and dependency bootstrap. No GPU workload or display test.",
+  "source": "3ff9a1ddf3766befb0c40ed54d3498ac60d58ac5",
+  "stdout_sha256": "268bfef95e955bc6f2c6c509323b4f3116fe47bcd7331b16292267612fb08377",
+  "storage": "ephemeral tmpfs"
+}

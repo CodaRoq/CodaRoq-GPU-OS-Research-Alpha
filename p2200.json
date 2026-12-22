@@ -1,0 +1,34 @@
+{
+  "backend": "Vulkan",
+  "cases": [
+    {
+      "case": "serialjoin",
+      "compute_submits": 1,
+      "digest": 3409036879,
+      "dispatches": 3,
+      "end_to_end_ns": 913346493,
+      "host_process_ns": 916047840,
+      "readback_bytes": 264,
+      "readbacks": 1,
+      "upload_bytes": 72
+    },
+    {
+      "case": "serialjoin+",
+      "compute_submits": 1,
+      "digest": 3409036879,
+      "dispatches": 3,
+      "end_to_end_ns": 850802246,
+      "host_process_ns": 819584082,
+      "readback_bytes": 200,
+      "readbacks": 1,
+      "upload_bytes": 36
+    }
+  ],
+  "device": "Quadro P2200",
+  "wgpu": "0.33.0",
+  "source": "04901e4f6a6d2f01f82d4444472d016abf1444b1",
+  "date": "2026-12-22",
+  "stdout_sha256": "ac4e3c2bce3d0be123d0e56a028b02aec8aa21b661d416961cdbc51014b5b61e",
+  "exit_code": 0,
+  "scope": "One run per case. Host timing includes pipeline setup, transfers, GPU wait and CPU reference checks. No GPU timestamps."
+}

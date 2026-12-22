@@ -1,0 +1,315 @@
+{
+  "backend": "Vulkan",
+  "base_zip_sha256": "5cea2e270e455815c569cde7a5ac1f4a339e8b2b40cb6567945b414bd1d92c82",
+  "date": "2026-12-22",
+  "device": "Quadro P2200",
+  "medians": {
+    "gpu": {
+      "elapsed_ns": 10017735.5,
+      "process_cpu_ns": 1453082.0
+    },
+    "host": {
+      "elapsed_ns": 11284523.0,
+      "process_cpu_ns": 2993430.5
+    }
+  },
+  "pairs": [
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 11099160,
+        "process_cpu_ns": 1507680,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10147387,
+        "process_cpu_ns": 711488,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 10795881,
+        "process_cpu_ns": 1433000,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10166400,
+        "process_cpu_ns": 724212,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 11344989,
+        "process_cpu_ns": 1770374,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10318624,
+        "process_cpu_ns": 1085093,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10760804,
+        "process_cpu_ns": 1492043,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 12013747,
+        "process_cpu_ns": 2816534,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10688090,
+        "process_cpu_ns": 1465717,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 12175394,
+        "process_cpu_ns": 3206335,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ],
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 11888644,
+        "process_cpu_ns": 3170327,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10032658,
+        "process_cpu_ns": 1301321,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 9412924,
+        "process_cpu_ns": 779389,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 10412586,
+        "process_cpu_ns": 1670709,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ],
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 10572334,
+        "process_cpu_ns": 1990300,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 9874113,
+        "process_cpu_ns": 1440447,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "host",
+        "elapsed_ns": 11322958,
+        "process_cpu_ns": 3227969,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      },
+      {
+        "decision": "gpu",
+        "elapsed_ns": 9899873,
+        "process_cpu_ns": 1578389,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 10002813,
+        "process_cpu_ns": 1688001,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 11429113,
+        "process_cpu_ns": 3278571,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 9914144,
+        "process_cpu_ns": 1596173,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 11246088,
+        "process_cpu_ns": 3255779,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ],
+    [
+      {
+        "decision": "gpu",
+        "elapsed_ns": 9636686,
+        "process_cpu_ns": 1732480,
+        "readback_bytes": 16,
+        "reads": 1,
+        "submissions": 1,
+        "upload_bytes": 24,
+        "writes": 1
+      },
+      {
+        "decision": "host",
+        "elapsed_ns": 11030542,
+        "process_cpu_ns": 3342622,
+        "readback_bytes": 16,
+        "reads": 2,
+        "submissions": 2,
+        "upload_bytes": 60,
+        "writes": 2
+      }
+    ]
+  ],
+  "seed": 23,
+  "shuffle_seed": 20261222,
+  "source": "d967f72e1918689e87989d66f856dd3459c0a882",
+  "stdout_sha256": "bdd63ee532445f8d0c994a9a7c153e34c50de45720487bf4613c1d4d33e4befb",
+  "verified_words": [
+    1429428306,
+    77597708,
+    3229874082,
+    75499785
+  ],
+  "warmup_excluded": [
+    {
+      "decision": "host",
+      "elapsed_ns": 220216785,
+      "process_cpu_ns": 216558738,
+      "readback_bytes": 16,
+      "reads": 2,
+      "submissions": 2,
+      "upload_bytes": 60,
+      "writes": 2
+    },
+    {
+      "decision": "gpu",
+      "elapsed_ns": 10287961,
+      "process_cpu_ns": 882424,
+      "readback_bytes": 16,
+      "reads": 1,
+      "submissions": 1,
+      "upload_bytes": 24,
+      "writes": 1
+    }
+  ],
+  "wgpu": "0.33.0"
+}

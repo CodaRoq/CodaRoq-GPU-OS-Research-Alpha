@@ -1,0 +1,20 @@
+{
+  "arena_bytes": 24448,
+  "compiler_version": "13.3.0",
+  "date": "2026-12-22",
+  "flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17"
+  ],
+  "gpu_submissions": 0,
+  "input_bytes": 16396,
+  "input_sha256": "b80ecd90c76b8c5ef0dfa8f505d7d0b8e456826ea66c90d7248e8c47a8aa468a",
+  "kernel_ns": 132094,
+  "kind": "native_cpu_bytecode_baseline",
+  "source": "21105a9fefc48cc708d8393d280d95e02eafa304",
+  "source_sha256": "3970e0799955f23373e348963fcca29a836444476b7b9541ddeb54f2ec1a1153",
+  "stdout_sha256": "addf89fcb0ba7d53e4bfb4ab9af1e906203619d41a10ff256aef067883b2c559",
+  "subprocess_elapsed_ns": 2290673,
+  "verified_task_sums": 64
+}

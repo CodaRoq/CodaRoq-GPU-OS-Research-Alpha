@@ -1,0 +1,100 @@
+{
+  "source": "456c62db05269c6e793b1e7688e65c4f711b330b",
+  "device": "Quadro P2200",
+  "backend": "Vulkan",
+  "date": "2026-12-22",
+  "phases": [
+    {
+      "elapsed_seconds": 0.177924,
+      "phase": "bindings"
+    },
+    {
+      "elapsed_seconds": 0.606128,
+      "phase": "create_device"
+    },
+    {
+      "elapsed_seconds": 0.861053,
+      "phase": "bootstrap_encode"
+    },
+    {
+      "elapsed_seconds": 104.664967,
+      "phase": "bootstrap_submit"
+    },
+    {
+      "elapsed_seconds": 104.681975,
+      "phase": "bootstrap_submit_returned"
+    },
+    {
+      "elapsed_seconds": 104.723749,
+      "phase": "bootstrap_complete"
+    },
+    {
+      "elapsed_seconds": 104.723951,
+      "phase": "compute_encode"
+    },
+    {
+      "elapsed_seconds": 104.741015,
+      "phase": "compute_submit"
+    },
+    {
+      "elapsed_seconds": 104.741192,
+      "phase": "compute_submit_returned"
+    },
+    {
+      "elapsed_seconds": 104.741982,
+      "phase": "compute_complete"
+    },
+    {
+      "elapsed_seconds": 104.742202,
+      "phase": "layers_encode"
+    },
+    {
+      "elapsed_seconds": 104.760014,
+      "phase": "layers_submit"
+    },
+    {
+      "elapsed_seconds": 104.760175,
+      "phase": "layers_submit_returned"
+    },
+    {
+      "elapsed_seconds": 104.763167,
+      "phase": "layers_complete"
+    },
+    {
+      "elapsed_seconds": 104.763373,
+      "phase": "composite_encode"
+    },
+    {
+      "elapsed_seconds": 104.763817,
+      "phase": "composite_submit"
+    },
+    {
+      "elapsed_seconds": 104.763946,
+      "phase": "composite_submit_returned"
+    },
+    {
+      "elapsed_seconds": 104.766099,
+      "phase": "composite_complete"
+    },
+    {
+      "elapsed_seconds": 104.766317,
+      "phase": "readback"
+    },
+    {
+      "elapsed_seconds": 104.822547,
+      "phase": "cleanup"
+    },
+    {
+      "elapsed_seconds": 104.82795,
+      "format": "rgba8unorm-srgb",
+      "hardware_acceptance": false,
+      "height": 800,
+      "phase": "captured",
+      "rgba_sha256": "9ffffd83b3b1b8461db2b1e9e9514f84ee0135ada3a0a4f8e1a1ba8c54021758",
+      "width": 1280,
+      "x11": false
+    }
+  ],
+  "stdout_sha256": "d20261f5a7318c789587935a9ccdd16ea51ad357c53c9a5703fbc951608ce1bd",
+  "png_sha256": "36e1b09c920c298ee34e15d59c6b860499e64db3ed3dea2cb5de9be2dd1ecfa3"
+}

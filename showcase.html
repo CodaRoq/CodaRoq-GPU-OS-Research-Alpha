@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'">
+<title>CodaRoq GPU OS | Research Alpha 1</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1000px;padding:4vw;color:#e8edf4;background:#0d131c;font:17px/1.55 system-ui,sans-serif}
+header,section,footer{padding:2.2rem 0;border-bottom:1px solid #364658}
+h1,h2{letter-spacing:-.04em;line-height:1.07;margin:.4em 0}h1{font-size:clamp(36px,7vw,72px)}h2{font-size:clamp(26px,4vw,40px)}
+p{max-width:72ch;color:#c0cbd9}a,.mono,small{color:#84e7d1}strong{color:white}
+small,.mono,td{font:500 15px/1.6 ui-monospace,monospace}small{letter-spacing:.1em}
+input{accent-color:#84e7d1;width:18px;height:18px;vertical-align:middle}label{display:inline-block;cursor:pointer;padding:10px 16px 10px 6px}
+input:checked+label{color:#84e7d1;font-weight:700}input:focus-visible+label{outline:2px solid white}
+article,.before,.after{display:none}#r0:checked~.r0,#r1:checked~.r1,#before:checked~.before,#after:checked~.after{display:block}
+.slots{display:flex;gap:.6vw}b{flex:1;text-align:center;padding:1rem 0;border-radius:5px}.on{background:#84e7d1;color:#0d131c}.off{border:1px dashed #72829a;color:#acb9c8}
+table{width:100%;border-collapse:collapse}th,td{padding:10px 2px;text-align:right;border-bottom:1px solid #364658}th:first-child,td:first-child{text-align:left}img{width:100%;height:auto;margin-top:12px}@media(max-width:480px){small{font-size:13px;letter-spacing:.05em}th,td{font-size:13px}}
+</style>
+<header><small>CODAROQ GPU OS &nbsp; / &nbsp; RESEARCH ALPHA&nbsp;1</small>
+<h1>The GPU is the Computer.</h1>
+<p>How much work can a GPU organize after the host submits a single batch?</p>
+<p class="mono">Recorded evidence · Quadro P2200 · Vulkan · 19 and 22 December 2026</p>
+<p>These controls switch between saved results. The page does not launch the experiments. For live reproduction, follow the <a href="WALKTHROUGH.md">demonstration guide</a>.</p></header>
+<section><small>01 / SCHEDULING</small><h2>One submission. Two different workloads.</h2>
+<p>Change the initial seed. The GPU uses the low byte of an earlier result to select child tasks, even after rejecting a missing dependency. The host reads the four replies together.</p>
+<input type="radio" name="run" id="r0" checked><label for="r0">Seed 33</label><input type="radio" name="run" id="r1" ><label for="r1">Seed 116</label><article class="r0">
+<p>Root <strong>252505856</strong> &nbsp; / &nbsp; Selection mask <strong>0x00</strong></p>
+<div class="slots" aria-hidden="true"><b class="on">1</b><b class="off">2</b><b class="off">3</b><b class="off">4</b><b class="off">5</b><b class="off">6</b><b class="off">7</b><b class="off">8</b></div>
+<p>CPU reference predicts <strong>1 active</strong> out of eight child slots. A zero mask activates slot one.</p>
+<p>Command three returned <strong>305458396</strong> with <strong>4</strong> logical page grants and <strong>4</strong> releases.</p>
+<p class="mono">36 B in &nbsp; / &nbsp; 1 submission &nbsp; / &nbsp; 32 B out</p>
+</article><article class="r1">
+<p>Root <strong>1012085759</strong> &nbsp; / &nbsp; Selection mask <strong>0xFF</strong></p>
+<div class="slots" aria-hidden="true"><b class="on">1</b><b class="on">2</b><b class="on">3</b><b class="on">4</b><b class="on">5</b><b class="on">6</b><b class="on">7</b><b class="on">8</b></div>
+<p>CPU reference predicts <strong>8 active</strong> out of eight child slots. A zero mask activates slot one.</p>
+<p>Command three returned <strong>1529192090</strong> with <strong>15</strong> logical page grants and <strong>15</strong> releases.</p>
+<p class="mono">36 B in &nbsp; / &nbsp; 1 submission &nbsp; / &nbsp; 32 B out</p>
+</article>
+<a href="scheduler-extremes.json">Inspect both runs</a></section>
+<section><small>02 / PROGRAM EXECUTION</small><h2>Three programs share one arena.</h2>
+<p>A GPU interpreter executed CodaRoq bytecode in 1 dispatch. A CPU reference checked all 448 words. Offsets are in 32-bit words.</p>
+<table><thead><tr><th>Task</th><th>Offset</th><th>Words</th><th>Result</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>256</td><td>13,824</td></tr><tr><td>1</td><td>256</td><td>128</td><td>4,294,967,040</td></tr><tr><td>2</td><td>384</td><td>64</td><td>4,294,967,232</td></tr></tbody></table>
+<p><a href="programs.json">Inspect the program batch</a></p>
+<h3>At the 64-program limit</h3>
+<p>A separate dispatch completed 1,984 bytecode instructions and the host checked 6,112 words. Device timestamps measured <strong>1.547 ms</strong> for the compute pass. The host measured <strong>1,060.419 ms</strong> from runtime setup through teardown. These intervals overlap.</p>
+<p>The compiled CPU loop took <strong>0.132 ms</strong> on the same programs. It started with memory allocated and inputs decoded. The GPU pass also scheduled work and allocated task ranges. The CPU loop was faster in this observation.</p>
+<a href="capacity.json">GPU timestamps</a> &nbsp; / &nbsp; <a href="cpu-reference.json">CPU reference</a></section>
+<section><small>03 / HOST INVOLVEMENT</small><h2>Who chooses the next task?</h2>
+<p>Both paths ran the same two reductions on the GPU. With seed 23, the GPU could select the next inputs itself. All four result and accounting words matched the CPU reference.</p>
+<table><thead><tr><th>API activity</th><th>Host decides</th><th>GPU decides</th></tr></thead><tbody>
+<tr><td>Submissions</td><td>2</td><td>1</td></tr>
+<tr><td>Readbacks</td><td>2</td><td>1</td></tr>
+<tr><td>Upload</td><td>60 B</td><td>24 B</td></tr>
+<tr><td>Reply</td><td>16 B</td><td>16 B</td></tr>
+</tbody></table>
+<p>One intermediate host round trip disappears. The host still starts the batch and retrieves the results. <a href="handoff.json">Inspect the comparison</a></p></section>
+<section><small>04 / ATTENDED DESKTOP</small><h2>The desktop on the test machine.</h2>
+<p>19 December 2026 / v0.4. The host-assisted desktop opened in an X11 window on the P2200. This capture shows frame 120 before app interaction.</p>
+<a href="attended-063.png"><img src="attended-063.png" width="1920" height="1080" alt="Mountain lake wallpaper and eight application icons in the desktop dock"></a>
+<p>The desktop executable is outside this package. <a href="HARDWARE.md">Read the hardware notes</a></p></section>
+<section><small>05 / OFFSCREEN RESEARCH</small><h2>From a blank editor to nine bytes.</h2>
+<p>Compare two separate offscreen GPU captures. The left window is Files, the right is Notes. With synthetic input, Files shows “GPU ready” while Notes stays empty.</p>
+<input type="radio" name="view" id="before"><label for="before">Initial frame</label>
+<input type="radio" name="view" id="after" checked><label for="after">After input</label>
+<a class="before" href="desktop.png"><img src="desktop.png" alt="Two empty editors" width="1280" height="800"></a>
+<a class="after" href="editor.png"><img src="editor.png" alt="Files displays GPU ready and a nine-byte count" width="1280" height="800"></a>
+<p>Open the image at full size to inspect the text and byte counts. These frames demonstrate rendering and input routing. Physical display and keyboard delivery remain unresolved for this prototype. <a href="editor.json">Inspect the capture</a></p></section>
+<footer><strong>Where the host still participates</strong><p>Linux, the driver and host code still initialize resources, submit work, wait and collect results. The experiments demonstrate bounded device decisions. They do not measure CPU savings or establish autonomous boot.</p></footer></html>
